@@ -154,13 +154,13 @@ function CanyonCliffsAndProps({
     return items;
   }, [lowPreset]);
 
-  const signZ = -26;
+  const signZ = -22;
   const signX = trackCurveX(signZ);
 
   return (
     <group>
       {/* Overhead Neon Circuit Banner Gate (matches Preview Image 2!) */}
-      <group position={[signX - 8.2, 4.6, signZ]} rotation={[0, 0.22, -0.08]}>
+      <group position={[signX - 13.5, 3.2, signZ]} rotation={[0, 0.32, -0.06]}>
         <mesh>
           <boxGeometry args={[8.6, 1.25, 0.22]} />
           <meshStandardMaterial color="#0D1630" roughness={0.3} metalness={0.6} />

@@ -462,12 +462,12 @@ function HubWorldInner({
           <coneGeometry args={[15.2, 11.5, 11]} />
           <meshStandardMaterial color="#252C48" roughness={0.9} flatShading />
         </mesh>
-        <mesh position={[-5.2, -3.4, 2.5]} rotation={[0.15, 0.4, -0.2]}>
-          <dodecahedronGeometry args={[4.8, 0]} />
+        <mesh position={[-5.2, -5.2, 2.5]} rotation={[0.15, 0.4, -0.2]}>
+          <dodecahedronGeometry args={[4.4, 0]} />
           <meshStandardMaterial color="#1E253E" roughness={0.92} flatShading />
         </mesh>
-        <mesh position={[5.8, -3.6, 1.8]} rotation={[-0.1, -0.5, 0.2]}>
-          <dodecahedronGeometry args={[4.5, 0]} />
+        <mesh position={[5.8, -5.3, 1.8]} rotation={[-0.1, -0.5, 0.2]}>
+          <dodecahedronGeometry args={[4.2, 0]} />
           <meshStandardMaterial color="#1E253E" roughness={0.92} flatShading />
         </mesh>
 
