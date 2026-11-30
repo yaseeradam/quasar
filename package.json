@@ -1,0 +1,20 @@
+{
+  "name": "quasar-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QUASAR — Offline-first 3D Educational Gaming Platform (Option B: Electron + React + Three.js + SQLite + Laravel/Sync API)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace=@quasar/shared-contracts && npm run test --workspace=@quasar/sync-server",
+    "dev:api": "npm run dev --workspace=@quasar/sync-server",
+    "dev:teacher": "npm run dev --workspace=@quasar/teacher-web",
+    "dev:desktop": "npm run dev --workspace=@quasar/desktop",
+    "build:contracts": "npm run build --workspace=@quasar/shared-contracts",
+    "build:desktop": "npm run build --workspace=@quasar/desktop",
+    "build:teacher": "npm run build --workspace=@quasar/teacher-web",
+    "build:all": "npm run build:contracts && npm run build:teacher && npm run build:desktop"
+  }
+}

@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cosmic-navy: #0B1020;
+  --color-deep-space: #171D38;
+  --color-nebula-purple: #8057E5;
+  --color-stellar-cyan: #36D5F2;
+  --color-reward-orange: #FFB547;
+  --color-success-green: #43C98B;
+  --color-alert-coral: #F16C85;
+  --color-muted-blue: #A8B3D1;
+
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    background-color: #0B1020;
+    color: #FFFFFF;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+  }
+}
+
+.font-mono-stats {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-cosmic {
+  background: rgba(23, 29, 56, 0.78);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(54, 213, 242, 0.25);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 24px rgba(54, 213, 242, 0.35);
+}
+
+.glow-purple {
+  box-shadow: 0 0 24px rgba(128, 87, 229, 0.4);
+}
